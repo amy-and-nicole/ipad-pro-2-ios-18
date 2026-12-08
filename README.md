@@ -2,6 +2,8 @@
 
 A port of iPadOS 18 to the iPad Pro 2nd generation (A10X, `iPad7,1`–`iPad7,4`). Apple never shipped iPadOS 18 for this hardware; this repo brings it up by adapting the iPad 7's iPadOS 18 firmware to the A10X iPads with donor parts from the Apple TV 4K (1st generation) tvOS 18 firmware.
 
+![iPad Pro 10.5" with iOS 18 home screen](.photos/PXL_20261208_234920728.jpg) ![iPad Pro 10.5" with iOS 18 "about" page](.photos/PXL_20261208_233932698.jpg)
+
 ## Supported devices
 
 | Model     | Board | Name                      |
